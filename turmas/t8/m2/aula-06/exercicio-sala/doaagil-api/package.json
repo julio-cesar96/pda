@@ -1,0 +1,25 @@
+{
+  "name": "doaagil-api",
+  "version": "1.0.0",
+  "description": "API do DoaÁgil (ponto de partida do exercício em sala da Aula 6)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "ver-usuarios": "node scripts/ver-usuarios.js"
+  },
+  "license": "ISC",
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "sequelize": "6.37.8",
+    "sqlite3": "6.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.14"
+  }
+}

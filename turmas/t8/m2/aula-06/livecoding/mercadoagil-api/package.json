@@ -1,0 +1,33 @@
+{
+  "name": "mercadoagil-api",
+  "version": "1.0.0",
+  "description": "API do MercadoÁgil (T8 · M2 · Aula 6)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "criar-admin": "node scripts/criar-admin.js",
+    "ver-usuarios": "node scripts/ver-usuarios.js",
+    "db:start": "pglite-server --db=./pgdata --port=5544"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "bcrypt": "6.0.0",
+    "dotenv": "18.0.10",
+    "express": "5.3.0",
+    "express-rate-limit": "8.7.6",
+    "jsonwebtoken": "9.0.3",
+    "pg": "8.23.1",
+    "sequelize": "6.37.8",
+    "sqlite3": "6.0.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.6.3",
+    "@electric-sql/pglite-socket": "0.3.4",
+    "nodemon": "3.1.14"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}
